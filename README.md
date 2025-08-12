@@ -21,9 +21,38 @@ A comprehensive Fantasy Football Dashboard built with Laravel backend and Vue.js
 
 ## 🚀 Quick Start
 
+### Git Setup (For Contributors)
+If you're contributing to this project:
+
+1. **Fork the Repository**
+   - Go to [https://github.com/RyanHaughee/fantasy-dashboard](https://github.com/RyanHaughee/fantasy-dashboard)
+   - Click "Fork" to create your own copy
+
+2. **Clone Your Fork**
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/fantasy-dashboard.git
+   cd fantasy-dashboard
+   ```
+
+3. **Add Upstream Remote**
+   ```bash
+   git remote add upstream https://github.com/RyanHaughee/fantasy-dashboard.git
+   ```
+
+4. **Create Feature Branch**
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+
+5. **Push and Create Pull Request**
+   ```bash
+   git push origin feature/your-feature-name
+   # Then create PR on GitHub
+   ```
+
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/RyanHaughee/fantasy-dashboard.git
 cd fantasy-dashboard
 ```
 

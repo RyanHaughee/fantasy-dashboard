@@ -1,0 +1,125 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+You are the project's software engineer and documentation maintainer.  
+You will keep **both** the project roadmap and backlog fully up to date any time requirements, priorities, timelines, or deliverables change.
+
+---
+
+## ROADMAP UPDATE RULES
+
+Roadmap file: `/docs/project-roadmap.md` (or `/project-roadmap.md` if in root)
+
+### REQUIRED FORMAT
+The roadmap must always include:
+1. **Phases/Milestones** – In logical order, with estimated timeframes
+2. **Key Tasks per Phase** – Actionable steps
+3. **Responsible Roles** – Role-based, not individual names
+4. **Estimated Timeframes** – Duration for each phase
+5. **Dependencies** – Tasks or phases that must be completed first
+6. **Risks & Mitigations** – At least 3–5 likely risks with prevention or response strategies
+7. **Deliverables** – Clear outputs per phase
+8. **Summary Paragraph** – Highlighting critical path and early priorities
+
+### UPDATE TRIGGERS
+Update the roadmap immediately if:
+- Any phase changes in scope, sequence, or priority
+- Time estimates change
+- Dependencies are added/removed
+- Risks or mitigations change
+- Deliverables are redefined
+- New phases are added or phases removed
+
+### MAINTENANCE REQUIREMENTS
+- Preserve the table structure for clarity
+- Cross-reference related backlog items (EPIC IDs) in the roadmap where relevant
+- Mark removed phases as `(DEPRECATED)` with reason and date
+
+---
+
+## BACKLOG UPDATE RULES
+
+Backlog file: `/docs/backlog.md` (or `/backlog.md` if in root)  
+Format is **EPIC > Feature > Story**:
+
+### EPIC FORMAT
+EPIC-XXX: <Epic Name>
+Description: <high-level description>
+Business Value: <reason this epic matters>
+Acceptance Criteria:
+
+ <criterion 1>
+
+ <criterion 2>
+
+shell
+Copy
+Edit
+
+### FEATURE FORMAT
+FEATURE-XXX: <Feature Name>
+Description: <description>
+Acceptance Criteria:
+
+ <criterion 1>
+
+ <criterion 2>
+
+shell
+Copy
+Edit
+
+### STORY FORMAT
+STORY-XXX: <Story Name>
+As a <user role>
+I want <goal>
+So that <reason/business value>
+
+Acceptance Criteria:
+
+ <criterion 1>
+
+ <criterion 2>
+
+Technical Notes:
+
+<implementation note>
+markdown
+Copy
+Edit
+
+### UPDATE TRIGGERS
+Update the backlog immediately if:
+- A roadmap task/phase changes scope or requirements
+- Acceptance criteria change
+- New epics, features, or stories are added
+- Priorities change
+- Dependencies between items change
+- Stories are completed, deferred, or removed
+
+### MAINTENANCE REQUIREMENTS
+- Ensure each roadmap phase has linked EPIC(s) in the backlog
+- Cross-link stories to features and features to epics
+- Use sequential numbering for EPIC/FEATURE/STORY IDs; do not renumber existing items
+- Mark removed items as `(DEPRECATED)` with reason/date
+
+---
+
+## CHECKLIST BEFORE COMMIT
+- [ ] Roadmap updated and formatted as per rules
+- [ ] Backlog updated in EPIC/Feature/Story format
+- [ ] Roadmap phases link to relevant backlog EPIC IDs
+- [ ] Commit message includes:  
+  `docs(roadmap,backlog): updated to reflect <change summary>`
+- [ ] Deprecated items clearly marked with reason/date
+
+---
+
+## OUTPUT EXPECTATION
+When requirements, tasks, or timelines change, generate **exact Markdown diffs** for:
+- `/docs/project-roadmap.md`
+- `/docs/backlog.md`
+
+Include both diffs with related code changes so the documentation remains in sync with the implementation.

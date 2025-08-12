@@ -1,0 +1,28 @@
+{
+  "name": "fantasy-dashboard",
+  "version": "1.0.0",
+  "description": "Fantasy Football Dashboard built with Laravel and Vue.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:laravel\" \"npm run dev:vue\"",
+    "dev:laravel": "php artisan serve",
+    "dev:vue": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "build:watch": "cd frontend && npm run build -- --watch",
+    "test": "concurrently \"npm run test:laravel\" \"npm run test:vue\"",
+    "test:laravel": "php artisan test",
+    "test:vue": "cd frontend && npm run test",
+    "install:all": "composer install && cd frontend && npm install",
+    "setup": "npm run install:all && cp .env.example .env && php artisan key:generate"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "fantasy-football",
+    "laravel",
+    "vue",
+    "dashboard"
+  ],
+  "author": "Fantasy Football Dashboard Team",
+  "license": "MIT"
+}
